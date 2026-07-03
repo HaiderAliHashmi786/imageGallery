@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <div class="gallery">
+
+        <img src="images/1.PNG" alt="" onclick="openImage(this.src)">
+        <img src="images/2.PNG" alt="" onclick="openImage(this.src)">
+        <img src="images/3.PNG" alt="" onclick="openImage(this.src)">
+        <img src="images/4.PNG" alt="" onclick="openImage(this.src)">
+        <img src="images/5.png" alt="" onclick="openImage(this.src)">
+        <img src="images/6.png" alt="" onclick="openImage(this.src)">
+
+    </div>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close" onclick="closeImage()">&times;</span>
+
+        <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+
+        <img id="lightbox-img">
+
+        <button class="next" onclick="changeImage(1)">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
